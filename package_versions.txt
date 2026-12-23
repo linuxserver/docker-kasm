@@ -120,7 +120,7 @@ depd                                                                          2.
 destroy                                                                       1.2.0                                         npm                          
 diff                                                                          8.0.4                                         npm                          
 diffutils                                                                     1:3.10-1ubuntu0.1                             deb                          
-dirmngr                                                                       2.4.4-2ubuntu17.6                             deb                          
+dirmngr                                                                       2.4.4-2ubuntu17.7                             deb                          
 docker-ce                                                                     5:29.10.2-1~ubuntu.24.04~noble                deb                          
 docker-ce-cli                                                                 5:29.10.2-1~ubuntu.24.04~noble                deb                          
 docker-compose-plugin                                                         5.8.1-1~ubuntu.24.04~noble                    deb                          
@@ -489,9 +489,9 @@ github.com/zclconf/go-cty                                                     v1
 github.com/zmap/zcrypto                                                       v0.0.0-20230310154051-c8b263fd8300            go-module                    
 github.com/zmap/zlint/v3                                                      v3.5.0                                        go-module                    
 glob                                                                          13.0.6                                        npm                          
-gnupg                                                                         2.4.4-2ubuntu17.6                             deb                          
-gnupg-l10n                                                                    2.4.4-2ubuntu17.6                             deb                          
-gnupg-utils                                                                   2.4.4-2ubuntu17.6                             deb                          
+gnupg                                                                         2.4.4-2ubuntu17.7                             deb                          
+gnupg-l10n                                                                    2.4.4-2ubuntu17.7                             deb                          
+gnupg-utils                                                                   2.4.4-2ubuntu17.7                             deb                          
 go.etcd.io/bbolt                                                              v1.5.0                                        go-module  (+1 duplicate)    
 go.etcd.io/etcd/api/v3                                                        v3.6.15                                       go-module                    
 go.etcd.io/etcd/client/pkg/v3                                                 v3.6.15                                       go-module                    
@@ -575,12 +575,12 @@ gopd                                                                          1.
 gopkg.in/inf.v0                                                               v0.9.1                                        go-module  (+2 duplicates)   
 gopkg.in/ini.v1                                                               v1.67.3                                       go-module                    
 gotest.tools/v3                                                               v3.5.2                                        go-module                    
-gpg                                                                           2.4.4-2ubuntu17.6                             deb                          
-gpg-agent                                                                     2.4.4-2ubuntu17.6                             deb                          
-gpg-wks-client                                                                2.4.4-2ubuntu17.6                             deb                          
-gpgconf                                                                       2.4.4-2ubuntu17.6                             deb                          
-gpgsm                                                                         2.4.4-2ubuntu17.6                             deb                          
-gpgv                                                                          2.4.4-2ubuntu17.6                             deb                          
+gpg                                                                           2.4.4-2ubuntu17.7                             deb                          
+gpg-agent                                                                     2.4.4-2ubuntu17.7                             deb                          
+gpg-wks-client                                                                2.4.4-2ubuntu17.7                             deb                          
+gpgconf                                                                       2.4.4-2ubuntu17.7                             deb                          
+gpgsm                                                                         2.4.4-2ubuntu17.7                             deb                          
+gpgv                                                                          2.4.4-2ubuntu17.7                             deb                          
 graceful-fs                                                                   4.2.11                                        npm                          
 grep                                                                          3.11-4build1                                  deb                          
 gzip                                                                          1.12-1ubuntu3.2                               deb                          
@@ -622,7 +622,7 @@ k8s.io/klog/v2                                                                v2
 k8s.io/streaming                                                              v0.37.0                                       go-module                    
 k8s.io/utils                                                                  v0.0.0-20260626114624-be93311217bd            go-module                    
 kasm-wizard                                                                   0.0.1                                         npm                          
-keyboxd                                                                       2.4.4-2ubuntu17.6                             deb                          
+keyboxd                                                                       2.4.4-2ubuntu17.7                             deb                          
 krb5-locales                                                                  1.20.1-6ubuntu2.12                            deb                          
 libacl1                                                                       2.3.2-1build1.1                               deb                          
 libapparmor1                                                                  4.0.1really4.0.1-0ubuntu0.24.04.9             deb                          
@@ -711,8 +711,8 @@ libpcre2-8-0                                                                  10
 libproc2-0                                                                    2:4.0.4-4ubuntu3.3                            deb                          
 libpsl5t64                                                                    0.21.2-1.1build1                              deb                          
 libpython3-stdlib                                                             3.12.3-0ubuntu2.1                             deb                          
-libpython3.12-minimal                                                         3.12.3-1ubuntu0.18                            deb                          
-libpython3.12-stdlib                                                          3.12.3-1ubuntu0.18                            deb                          
+libpython3.12-minimal                                                         3.12.3-1ubuntu0.19                            deb                          
+libpython3.12-stdlib                                                          3.12.3-1ubuntu0.19                            deb                          
 libreadline8t64                                                               8.2-4build1                                   deb                          
 libreiserfscore0t64                                                           1:3.6.27-7.1build1                            deb                          
 librtmp1                                                                      2.4+20151223.gitfa8646d.1-2build7             deb                          
@@ -730,7 +730,7 @@ libss2                                                                        1.
 libssh-4                                                                      0.10.6-2ubuntu0.6                             deb                          
 libssl3t64                                                                    3.0.13-0ubuntu3.18                            deb                          
 libstdc++6                                                                    14.2.0-4ubuntu2~24.04.2                       deb                          
-libsubid4                                                                     1:4.13+dfsg1-4ubuntu3.2                       deb                          
+libsubid4                                                                     1:4.13+dfsg1-4ubuntu3.4                       deb                          
 libsystemd0                                                                   255.4-1ubuntu8.19                             deb                          
 libtasn1-6                                                                    4.19.0-3ubuntu0.24.04.2                       deb                          
 libtinfo6                                                                     6.4+20240113-1ubuntu2.2                       deb                          
@@ -746,7 +746,7 @@ libzstd1                                                                      1.
 locales                                                                       2.39-0ubuntu8.13                              deb                          
 lodash                                                                        4.18.1                                        npm                          
 lodash.camelcase                                                              4.3.0                                         npm                          
-login                                                                         1:4.13+dfsg1-4ubuntu3.2                       deb                          
+login                                                                         1:4.13+dfsg1-4ubuntu3.4                       deb                          
 logsave                                                                       1.47.0-2.4~exp1ubuntu4.1                      deb                          
 long                                                                          5.3.2                                         npm                          
 lru-cache                                                                     11.5.1                                        npm                          
@@ -811,11 +811,11 @@ pacote                                                                        21
 pagent                                                                        UNKNOWN                                       binary                       
 parse-conflict-json                                                           5.0.1                                         npm                          
 parseurl                                                                      1.3.3                                         npm                          
-passwd                                                                        1:4.13+dfsg1-4ubuntu3.2                       deb                          
+passwd                                                                        1:4.13+dfsg1-4ubuntu3.4                       deb                          
 path-scurry                                                                   2.0.2                                         npm                          
 path-to-regexp                                                                0.1.13                                        npm                          
-perl                                                                          5.38.2-3.2ubuntu0.8                           deb                          
-perl-base                                                                     5.38.2-3.2ubuntu0.8                           deb                          
+perl                                                                          5.38.2-3.2ubuntu0.9                           deb                          
+perl-base                                                                     5.38.2-3.2ubuntu0.9                           deb                          
 picomatch                                                                     4.0.4                                         npm                          
 pigz                                                                          2.8-1                                         deb                          
 pinentry-curses                                                               1.2.1-3ubuntu5                                deb                          
@@ -832,8 +832,8 @@ publicsuffix                                                                  20
 pump                                                                          3.0.4                                         npm                          
 python3                                                                       3.12.3-0ubuntu2.1                             deb                          
 python3-minimal                                                               3.12.3-0ubuntu2.1                             deb                          
-python3.12                                                                    3.12.3-1ubuntu0.18                            deb                          
-python3.12-minimal                                                            3.12.3-1ubuntu0.18                            deb                          
+python3.12                                                                    3.12.3-1ubuntu0.19                            deb                          
+python3.12-minimal                                                            3.12.3-1ubuntu0.19                            deb                          
 qrcode-terminal                                                               0.12.0                                        npm                          
 qs                                                                            6.16.3                                        npm                          
 range-parser                                                                  1.2.1                                         npm                          
@@ -863,7 +863,7 @@ sigstore                                                                      4.
 smart-buffer                                                                  4.2.0                                         npm                          
 socket.io                                                                     4.8.4                                         npm                          
 socket.io-adapter                                                             2.5.9                                         npm                          
-socket.io-parser                                                              4.2.7                                         npm                          
+socket.io-parser                                                              4.2.8                                         npm                          
 socks                                                                         2.8.9                                         npm                          
 socks-proxy-agent                                                             8.0.5                                         npm                          
 spdx-exceptions                                                               2.5.0                                         npm                          
@@ -882,12 +882,12 @@ strip-ansi                                                                    6.
 sudo                                                                          1.9.15p5-3ubuntu5.24.04.5                     deb                          
 supports-color                                                                10.2.2                                        npm                          
 systemd-standalone-sysusers                                                   255.4-1ubuntu8.19                             deb                          
-systeminformation                                                             5.33.34                                       npm                          
+systeminformation                                                             5.33.39                                       npm                          
 sysvinit-utils                                                                3.08-6ubuntu3                                 deb                          
 tags.cncf.io/container-device-interface                                       v1.1.1                                        go-module  (+2 duplicates)   
 tags.cncf.io/container-device-interface                                       v1.1.2                                        go-module  (+4 duplicates)   
 tags.cncf.io/container-device-interface/specs-go                              v1.1.1                                        go-module  (+6 duplicates)   
-tar                                                                           1.35+dfsg-3ubuntu0.4                          deb                          
+tar                                                                           1.35+dfsg-3ubuntu0.5                          deb                          
 tar                                                                           7.5.22                                        npm                          
 tar-fs                                                                        2.1.6                                         npm                          
 tar-stream                                                                    2.2.0                                         npm                          
@@ -901,7 +901,7 @@ tweetnacl                                                                     0.
 type-is                                                                       1.6.18                                        npm                          
 tzdata                                                                        2026f-0ubuntu0.24.04.1                        deb                          
 ubuntu-keyring                                                                2023.11.28.1                                  deb                          
-uidmap                                                                        1:4.13+dfsg1-4ubuntu3.2                       deb                          
+uidmap                                                                        1:4.13+dfsg1-4ubuntu3.4                       deb                          
 undici                                                                        6.29.1                                        npm                          
 undici-types                                                                  8.9.0                                         npm                          
 unminimize                                                                    0.2.1                                         deb                          
@@ -917,7 +917,7 @@ which                                                                         6.
 wrap-ansi                                                                     7.0.0                                         npm                          
 wrappy                                                                        1.0.2                                         npm                          
 write-file-atomic                                                             7.0.1                                         npm                          
-ws                                                                            8.23.2                                        npm                          
+ws                                                                            8.23.4                                        npm                          
 xfsprogs                                                                      6.6.0-1ubuntu2.1                              deb                          
 xz-utils                                                                      5.6.1+really5.4.5-1ubuntu0.4                  deb                          
 y18n                                                                          5.0.8                                         npm                          
