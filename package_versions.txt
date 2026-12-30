@@ -58,6 +58,8 @@ archy                                                                         1.
 argparse                                                                      2.0.1                                         npm                          
 array-flatten                                                                 1.1.1                                         npm                          
 asn1                                                                          0.2.6                                         npm                          
+async-function                                                                1.0.0                                         npm                          
+async-generator-function                                                      1.0.0                                         npm                          
 balanced-match                                                                4.0.4                                         npm                          
 base-files                                                                    13ubuntu10.5                                  deb                          
 base-passwd                                                                   3.6.3build1                                   deb                          
@@ -109,7 +111,7 @@ cpu-features                                                                  0.
 cron                                                                          3.0pl1-184ubuntu2                             deb                          
 cron-daemon-common                                                            3.0pl1-184ubuntu2                             deb                          
 cssesc                                                                        3.0.0                                         npm                          
-curl                                                                          8.5.0-2ubuntu10.16                            deb                          
+curl                                                                          8.5.0-2ubuntu10.17                            deb                          
 dario.cat/mergo                                                               v1.0.2                                        go-module  (+1 duplicate)    
 dash                                                                          0.5.12-6ubuntu5                               deb                          
 debconf                                                                       1.5.86ubuntu1                                 deb                          
@@ -158,8 +160,9 @@ function-bind                                                                 1.
 fuse-overlayfs                                                                1.13-1                                        deb                          
 fuse3                                                                         3.14.0-5build1                                deb                          
 gcc-14-base                                                                   14.2.0-4ubuntu2~24.04.2                       deb                          
+generator-function                                                            2.0.1                                         npm                          
 get-caller-file                                                               2.0.5                                         npm                          
-get-intrinsic                                                                 1.3.0                                         npm                          
+get-intrinsic                                                                 1.3.2                                         npm                          
 get-proto                                                                     1.0.1                                         npm                          
 github.com/Azure/azure-sdk-for-go/sdk/azcore                                  v1.21.1                                       go-module                    
 github.com/Azure/azure-sdk-for-go/sdk/internal                                v1.12.0                                       go-module                    
@@ -592,7 +595,7 @@ http-cache-semantics                                                          4.
 http-errors                                                                   2.0.1                                         npm                          
 http-proxy-agent                                                              7.0.2                                         npm                          
 https-proxy-agent                                                             7.0.6                                         npm                          
-iconv-lite                                                                    0.4.24                                        npm                          
+iconv-lite                                                                    0.4.25                                        npm                          
 iconv-lite                                                                    0.7.2                                         npm                          
 ieee754                                                                       1.2.1                                         npm                          
 ignore-walk                                                                   8.0.0                                         npm                          
@@ -607,7 +610,7 @@ iptables                                                                      1.
 is-cidr                                                                       6.0.4                                         npm                          
 is-fullwidth-code-point                                                       3.0.0                                         npm                          
 isexe                                                                         4.0.0                                         npm                          
-jq                                                                            1.7.1-3ubuntu0.24.04.3                        deb                          
+jq                                                                            1.7.1-3ubuntu0.24.04.4                        deb                          
 js-yaml                                                                       4.3.3                                         npm                          
 json-parse-even-better-errors                                                 5.0.0                                         npm                          
 json-stringify-nice                                                           1.1.4                                         npm                          
@@ -623,7 +626,7 @@ k8s.io/streaming                                                              v0
 k8s.io/utils                                                                  v0.0.0-20260626114624-be93311217bd            go-module                    
 kasm-wizard                                                                   0.0.1                                         npm                          
 keyboxd                                                                       2.4.4-2ubuntu17.7                             deb                          
-krb5-locales                                                                  1.20.1-6ubuntu2.12                            deb                          
+krb5-locales                                                                  1.20.1-6ubuntu2.13                            deb                          
 libacl1                                                                       2.3.2-1build1.1                               deb                          
 libapparmor1                                                                  4.0.1really4.0.1-0ubuntu0.24.04.9             deb                          
 libapt-pkg6.0t64                                                              2.8.4ubuntu0.1                                deb                          
@@ -636,21 +639,21 @@ libbpf1                                                                       1:
 libbrotli1                                                                    1.1.0-2ubuntu0.1                              deb                          
 libbsd0                                                                       0.12.1-1build1.1                              deb                          
 libbz2-1.0                                                                    1.0.8-5.1ubuntu0.1                            deb                          
-libc-bin                                                                      2.39-0ubuntu8.13                              deb                          
-libc6                                                                         2.39-0ubuntu8.13                              deb                          
+libc-bin                                                                      2.39-0ubuntu8.14                              deb                          
+libc6                                                                         2.39-0ubuntu8.14                              deb                          
 libcap-ng0                                                                    0.8.4-2build2                                 deb                          
 libcap2                                                                       1:2.66-5ubuntu2.4                             deb                          
 libcap2-bin                                                                   1:2.66-5ubuntu2.4                             deb                          
 libcom-err2                                                                   1.47.0-2.4~exp1ubuntu4.1                      deb                          
 libcrypt-dev                                                                  1:4.4.36-4build1                              deb                          
 libcrypt1                                                                     1:4.4.36-4build1                              deb                          
-libcurl4t64                                                                   8.5.0-2ubuntu10.16                            deb                          
+libcurl4t64                                                                   8.5.0-2ubuntu10.17                            deb                          
 libdb5.3t64                                                                   5.3.28+dfsg2-7                                deb                          
 libdebconfclient0                                                             0.271ubuntu3                                  deb                          
 libdevmapper1.02.1                                                            2:1.02.185-3ubuntu3.2                         deb                          
 libedit2                                                                      3.1-20230828-1build1                          deb                          
 libelf1t64                                                                    0.190-1.1ubuntu0.2                            deb                          
-libexpat1                                                                     2.6.1-2ubuntu0.9                              deb                          
+libexpat1                                                                     2.6.1-2ubuntu0.10                             deb                          
 libext2fs2t64                                                                 1.47.0-2.4~exp1ubuntu4.1                      deb                          
 libffi8                                                                       3.4.6-1build1                                 deb                          
 libfuse3-3                                                                    3.14.0-5build1                                deb                          
@@ -659,7 +662,7 @@ libgcrypt20                                                                   1.
 libgmp10                                                                      2:6.3.0+dfsg-2ubuntu6.1                       deb                          
 libgnutls30t64                                                                3.8.3-1.1ubuntu3.6                            deb                          
 libgpg-error0                                                                 1.47-3build2.1                                deb                          
-libgssapi-krb5-2                                                              1.20.1-6ubuntu2.12                            deb                          
+libgssapi-krb5-2                                                              1.20.1-6ubuntu2.13                            deb                          
 libhogweed6t64                                                                3.9.1-2.2build1.1                             deb                          
 libicu74                                                                      74.2-1ubuntu3.3                               deb                          
 libidn2-0                                                                     2.3.7-2build1.1                               deb                          
@@ -667,11 +670,11 @@ libinih1                                                                      55
 libip4tc2                                                                     1.8.10-3ubuntu2                               deb                          
 libip6tc2                                                                     1.8.10-3ubuntu2                               deb                          
 libjansson4                                                                   2.14-2build2                                  deb                          
-libjq1                                                                        1.7.1-3ubuntu0.24.04.3                        deb                          
-libk5crypto3                                                                  1.20.1-6ubuntu2.12                            deb                          
+libjq1                                                                        1.7.1-3ubuntu0.24.04.4                        deb                          
+libk5crypto3                                                                  1.20.1-6ubuntu2.13                            deb                          
 libkeyutils1                                                                  1.6.3-3build1                                 deb                          
-libkrb5-3                                                                     1.20.1-6ubuntu2.12                            deb                          
-libkrb5support0                                                               1.20.1-6ubuntu2.12                            deb                          
+libkrb5-3                                                                     1.20.1-6ubuntu2.13                            deb                          
+libkrb5support0                                                               1.20.1-6ubuntu2.13                            deb                          
 libksba8                                                                      1.6.6-1build1                                 deb                          
 libldap-common                                                                2.6.10+dfsg-0ubuntu0.24.04.1                  deb                          
 libldap2                                                                      2.6.10+dfsg-0ubuntu0.24.04.1                  deb                          
@@ -743,7 +746,7 @@ libuuid1                                                                      2.
 libxtables12                                                                  1.8.10-3ubuntu2                               deb                          
 libxxhash0                                                                    0.8.2-2build1                                 deb                          
 libzstd1                                                                      1.5.5+dfsg2-2ubuntu0.1                        deb                          
-locales                                                                       2.39-0ubuntu8.13                              deb                          
+locales                                                                       2.39-0ubuntu8.14                              deb                          
 lodash                                                                        4.18.1                                        npm                          
 lodash.camelcase                                                              4.3.0                                         npm                          
 login                                                                         1:4.13+dfsg1-4ubuntu3.4                       deb                          
@@ -879,10 +882,10 @@ stdlib                                                                        go
 string-width                                                                  4.2.3                                         npm                          
 string_decoder                                                                1.4.0                                         npm                          
 strip-ansi                                                                    6.0.1                                         npm                          
-sudo                                                                          1.9.15p5-3ubuntu5.24.04.5                     deb                          
+sudo                                                                          1.9.15p5-3ubuntu5.24.04.6                     deb                          
 supports-color                                                                10.2.2                                        npm                          
 systemd-standalone-sysusers                                                   255.4-1ubuntu8.19                             deb                          
-systeminformation                                                             5.33.39                                       npm                          
+systeminformation                                                             5.33.44                                       npm                          
 sysvinit-utils                                                                3.08-6ubuntu3                                 deb                          
 tags.cncf.io/container-device-interface                                       v1.1.1                                        go-module  (+2 duplicates)   
 tags.cncf.io/container-device-interface                                       v1.1.2                                        go-module  (+4 duplicates)   
