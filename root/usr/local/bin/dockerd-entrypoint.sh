@@ -133,7 +133,7 @@ if [ "$#" -eq 0 ] || [ "${1#-}" != "$1" ]; then
 	else
 		# TLS disabled (-e DOCKER_TLS_CERTDIR='') or missing certs
 		set -- dockerd \
-      --mtu="${DOCKER_MTU:-1500}" \
+			--mtu="${DOCKER_MTU:-1500}" \
 			--host="$dockerSocket" \
 			--host=tcp://0.0.0.0:2375 \
 			"$@"
